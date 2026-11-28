@@ -1,4 +1,4 @@
-**English** · [Português (Brasil)](README.pt-BR.md)
+**English** · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md)
 
 # llms-txt-lint
 
@@ -19,6 +19,8 @@ runs locally with the Python standard library only.
 - [Usage](#usage)
 - [FAQ](#faq)
 - [Limitations](#limitations)
+- [Learn more](#learn-more)
+- [Related repositories](#related-repositories)
 - [Contributing](#contributing)
 - [Author](#author)
 - [License](#license)
@@ -114,6 +116,24 @@ It checks the shape of the file, not whether the listed links exist or
 point to the right place. The llms.txt standard is not a single formal
 specification in 2026. This tool follows the most cited convention, which
 may change.
+
+## Learn more
+
+These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+
+- [O que é llms.txt?](https://lucasferrazseo.com/glossario/llms-txt/) (glossary entry, Lucas Ferraz SEO): what the file is and whether it is worth having.
+- [O llms.txt funciona? O que os dados de 2026 mostram](https://lucasferraz.com/blog/llms-txt-funciona-dados-2026/) (article on lucasferraz.com): what the 2026 data shows about llms.txt in practice.
+- [Gerador de llms.txt](https://lucasferrazseo.com/ferramentas/gerador-de-llms-txt/) (free online tool, Lucas Ferraz SEO): builds an llms.txt in the browser, ready to validate with this CLI.
+
+## Related repositories
+
+Other open source repositories by the same author:
+
+- [page-to-ai-markdown](https://github.com/LucasFerrazSEO/page-to-ai-markdown): CLI that turns a URL into the clean markdown an AI crawler reads without JavaScript.
+- [ai-bots-list](https://github.com/LucasFerrazSEO/ai-bots-list): Versioned list of AI crawlers (search and training) with a robots.txt checker.
+- [ai-readiness-check](https://github.com/LucasFerrazSEO/ai-readiness-check): CLI that scores a site's technical readiness for AI search (llms.txt, AI bots in robots.txt, entity schema).
+- [geo-lint-action](https://github.com/LucasFerrazSEO/geo-lint-action): GitHub Action that runs open source GEO checks on pull requests.
+- [citability-lint](https://github.com/LucasFerrazSEO/citability-lint): CLI that flags what keeps a passage from being cited by AI search.
 
 ## Contributing
 

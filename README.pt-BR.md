@@ -1,4 +1,4 @@
-[English](README.md) · **Português (Brasil)**
+[English](README.md) · **Português (Brasil)** · [Español](README.es.md)
 
 # llms-txt-lint
 
@@ -19,6 +19,8 @@ markdown. Roda localmente, só com a biblioteca padrão do Python.
 - [Uso](#uso)
 - [Perguntas frequentes](#perguntas-frequentes)
 - [Limitações](#limitações)
+- [Saiba mais](#saiba-mais)
+- [Repositórios relacionados](#repositórios-relacionados)
 - [Como contribuir](#como-contribuir)
 - [Autor](#autor)
 - [Licença](#licença)
@@ -114,6 +116,24 @@ Confere a forma do arquivo, não se os links listados existem de fato ou
 apontam para o lugar certo. O padrão llms.txt não é uma especificação
 formal única em 2026. Esta ferramenta segue a convenção mais citada, que
 pode mudar.
+
+## Saiba mais
+
+Estas páginas explicam o assunto com mais profundidade.
+
+- [O que é llms.txt?](https://lucasferrazseo.com/glossario/llms-txt/) (verbete do glossário da Lucas Ferraz SEO): o que é o arquivo e se vale a pena ter um.
+- [O llms.txt funciona? O que os dados de 2026 mostram](https://lucasferraz.com/blog/llms-txt-funciona-dados-2026/) (artigo no lucasferraz.com): o que os dados de 2026 mostram sobre o llms.txt na prática.
+- [Gerador de llms.txt](https://lucasferrazseo.com/ferramentas/gerador-de-llms-txt/) (ferramenta on-line gratuita da Lucas Ferraz SEO): monta um llms.txt no navegador, pronto para validar com esta CLI.
+
+## Repositórios relacionados
+
+Outros repositórios de código aberto do mesmo autor:
+
+- [page-to-ai-markdown](https://github.com/LucasFerrazSEO/page-to-ai-markdown): CLI que transforma uma URL no markdown limpo que um crawler de IA lê sem JavaScript.
+- [ai-bots-list](https://github.com/LucasFerrazSEO/ai-bots-list): Lista versionada de crawlers de IA (busca e treinamento) com verificador de robots.txt.
+- [ai-readiness-check](https://github.com/LucasFerrazSEO/ai-readiness-check): CLI que pontua a prontidão técnica de um site para a busca com IA (llms.txt, bots de IA no robots.txt, schema de entidade).
+- [geo-lint-action](https://github.com/LucasFerrazSEO/geo-lint-action): GitHub Action que roda verificações de GEO de código aberto nos pull requests.
+- [citability-lint](https://github.com/LucasFerrazSEO/citability-lint): CLI que aponta o que impede um trecho de ser citado pela busca com IA.
 
 ## Como contribuir
 
