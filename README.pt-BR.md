@@ -10,6 +10,8 @@ que vem se firmando como padrão do setor ([llmstxt.org](https://llmstxt.org)):
 título em H1, resumo curto em blockquote, seções em H2 com listas de links
 markdown. Roda localmente, só com a biblioteca padrão do Python.
 
+Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+
 ## Sumário
 
 - [Contexto](#contexto)

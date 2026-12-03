@@ -10,6 +10,8 @@ industry default ([llmstxt.org](https://llmstxt.org)): an H1 title, a short
 summary in a blockquote, and H2 sections with lists of markdown links. It
 runs locally with the Python standard library only.
 
+Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+
 ## Contents
 
 - [Background](#background)
