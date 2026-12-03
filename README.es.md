@@ -13,8 +13,27 @@ localmente y usa solo la biblioteca estándar de Python.
 
 Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
 
+## De un vistazo
+
+| | |
+|---|---|
+| Qué es | Validador de llms.txt de línea de comandos |
+| Para quién es | Propietarios de sitios y desarrolladores que publican un archivo llms.txt, también en CI/CD |
+| Problema que resuelve | Los archivos llms.txt reales varían mucho porque el formato no tiene una especificación única y obligatoria |
+| Qué verifica | H1 en la primera línea, resumen en blockquote justo después del título, al menos una sección H2, formato de la lista de enlaces, enlaces con URL vacía |
+| Entrada | Archivo llms.txt local |
+| Salida | Informe en la terminal con la línea de cada problema, código de salida 1 con --strict cuando hay advertencias |
+| Requisitos | Python 3.9+, solo biblioteca estándar |
+| Dónde se ejecuta | Localmente, sobre un archivo ya guardado |
+| Idioma del informe | Portugués de Brasil |
+| Limitaciones | Verifica la forma del archivo, no si los enlaces listados existen o apuntan al lugar correcto |
+| Licencia | MIT |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Cómo citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Contenido
 
+- [De un vistazo](#de-un-vistazo)
 - [Antecedentes](#antecedentes)
 - [Qué verifica](#qué-verifica)
 - [Requisitos](#requisitos)
