@@ -12,8 +12,27 @@ runs locally with the Python standard library only.
 
 Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
+## At a glance
+
+| | |
+|---|---|
+| What it is | Command-line llms.txt validator |
+| Who it is for | Site owners and developers who publish an llms.txt file, including in CI/CD |
+| Problem it solves | Real-world llms.txt files vary a lot because the format has no single mandatory specification |
+| What it checks | H1 on the first line, summary blockquote after the title, at least one H2 section, link list format, empty link URLs |
+| Input | Local llms.txt file |
+| Output | Terminal report with the line of each problem, exit code 1 with --strict when there is a warning |
+| Requirements | Python 3.9+, standard library only |
+| Runs on | Locally, on a file already saved |
+| Report language | Brazilian Portuguese |
+| Limitations | It checks the shape of the file, not whether the listed links exist or point to the right place |
+| License | MIT |
+| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| How to cite | `Cite this repository` (`CITATION.cff`) |
+
 ## Contents
 
+- [At a glance](#at-a-glance)
 - [Background](#background)
 - [What it checks](#what-it-checks)
 - [Requirements](#requirements)
