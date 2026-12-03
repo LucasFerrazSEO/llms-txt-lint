@@ -11,6 +11,8 @@ que se está convirtiendo en el estándar de la industria
 blockquote y secciones H2 con listas de enlaces en markdown. Se ejecuta
 localmente y usa solo la biblioteca estándar de Python.
 
+Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+
 ## Contenido
 
 - [Antecedentes](#antecedentes)

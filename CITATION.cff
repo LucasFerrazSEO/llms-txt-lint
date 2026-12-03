@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+type: software
+title: "llms-txt-lint"
+abstract: "llms.txt validator: checks an llms.txt file against the llmstxt.org convention (H1 title, summary blockquote, H2 sections, link lists). Python CLI, standard library only, by Lucas Ferraz."
+authors:
+  - family-names: Ferraz
+    given-names: Lucas
+    orcid: "https://orcid.org/0009-0004-1265-7226"
+    website: "https://lucasferraz.com"
+license: MIT
+repository-code: "https://github.com/LucasFerrazSEO/llms-txt-lint"
+url: "https://lucasferrazseo.com/glossario/llms-txt/"
+keywords:
+  - ai-search
+  - cli
+  - generative-engine-optimization
+  - geo
+  - linter
+  - llm
+  - llms-txt
+  - open-source
+  - python
+  - seo
