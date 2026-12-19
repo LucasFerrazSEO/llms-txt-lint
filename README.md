@@ -10,7 +10,7 @@ industry default ([llmstxt.org](https://llmstxt.org)): an H1 title, a short
 summary in a blockquote, and H2 sections with lists of markdown links. It
 runs locally with the Python standard library only.
 
-Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+Created and maintained by Lucas Ferraz, SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
 ## At a glance
 
@@ -27,7 +27,7 @@ Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Gener
 | Report language | Brazilian Portuguese |
 | Limitations | It checks the shape of the file, not whether the listed links exist or point to the right place |
 | License | MIT |
-| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), founder of [Lucas Ferraz SEO](https://lucasferrazseo.com), an SEO and GEO agency based in Belo Horizonte, Brazil, that serves companies across Brazil and Brazilians with a business in any country |
+| Author | Lucas Ferraz |
 | How to cite | `Cite this repository` (`CITATION.cff`) |
 
 ## Contents
@@ -140,10 +140,8 @@ may change.
 
 ## Learn more
 
-These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+This page explains the subject in more depth. It is written in Brazilian Portuguese.
 
-- [O que é llms.txt?](https://lucasferrazseo.com/glossario/llms-txt/) (glossary entry, Lucas Ferraz SEO): what the file is and whether it is worth having.
-- [O llms.txt funciona? O que os dados de 2026 mostram](https://lucasferraz.com/blog/llms-txt-funciona-dados-2026/) (article on lucasferraz.com): what the 2026 data shows about llms.txt in practice.
 - [Gerador de llms.txt](https://lucasferrazseo.com/ferramentas/gerador-de-llms-txt/) (free online tool, Lucas Ferraz SEO): builds an llms.txt in the browser, ready to validate with this CLI.
 
 ## Related repositories

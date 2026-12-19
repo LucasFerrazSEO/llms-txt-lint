@@ -11,7 +11,7 @@ que se está convirtiendo en el estándar de la industria
 blockquote y secciones H2 con listas de enlaces en markdown. Se ejecuta
 localmente y usa solo la biblioteca estándar de Python.
 
-Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+Creado y mantenido por Lucas Ferraz, especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
 
 ## De un vistazo
 
@@ -28,7 +28,7 @@ Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en 
 | Idioma del informe | Portugués de Brasil |
 | Limitaciones | Verifica la forma del archivo, no si los enlaces listados existen o apuntan al lugar correcto |
 | Licencia | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), agencia de SEO y GEO con sede en Belo Horizonte, Brasil, que atiende a empresas de todo Brasil y a brasileños con empresa en cualquier país |
+| Autor | Lucas Ferraz |
 | Cómo citar | `Cite this repository` (`CITATION.cff`) |
 
 ## Contenido
@@ -142,10 +142,8 @@ en 2026. Esta herramienta sigue la convención más citada, que puede cambiar.
 
 ## Más información
 
-Estas páginas explican el tema con más detalle. Están escritas en portugués de Brasil.
+Esta página explica el tema con más detalle. Está escrita en portugués de Brasil.
 
-- [O que é llms.txt?](https://lucasferrazseo.com/glossario/llms-txt/) (entrada del glosario de Lucas Ferraz SEO): qué es el archivo y si vale la pena tenerlo.
-- [O llms.txt funciona? O que os dados de 2026 mostram](https://lucasferraz.com/blog/llms-txt-funciona-dados-2026/) (artículo en lucasferraz.com): lo que muestran los datos de 2026 sobre llms.txt en la práctica.
 - [Gerador de llms.txt](https://lucasferrazseo.com/ferramentas/gerador-de-llms-txt/) (herramienta en línea gratuita de Lucas Ferraz SEO): arma un llms.txt en el navegador, listo para validar con esta CLI.
 
 ## Repositorios relacionados

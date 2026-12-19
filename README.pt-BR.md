@@ -10,7 +10,7 @@ que vem se firmando como padrão do setor ([llmstxt.org](https://llmstxt.org)):
 título em H1, resumo curto em blockquote, seções em H2 com listas de links
 markdown. Roda localmente, só com a biblioteca padrão do Python.
 
-Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+Criado e mantido por Lucas Ferraz, especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
 ## Resumo rápido
 
@@ -27,7 +27,7 @@ Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SE
 | Idioma do relatório | Português do Brasil |
 | Limitações | Confere a forma do arquivo, não se os links listados existem ou apontam para o lugar certo |
 | Licença | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com), agência de SEO e GEO de Belo Horizonte que atende empresas de todo o Brasil e brasileiros com empresa em qualquer país |
+| Autor | Lucas Ferraz |
 | Como citar | `Cite this repository` (`CITATION.cff`) |
 
 ## Sumário
@@ -140,10 +140,8 @@ pode mudar.
 
 ## Saiba mais
 
-Estas páginas explicam o assunto com mais profundidade.
+Esta página explica o assunto com mais profundidade.
 
-- [O que é llms.txt?](https://lucasferrazseo.com/glossario/llms-txt/) (verbete do glossário da Lucas Ferraz SEO): o que é o arquivo e se vale a pena ter um.
-- [O llms.txt funciona? O que os dados de 2026 mostram](https://lucasferraz.com/blog/llms-txt-funciona-dados-2026/) (artigo no lucasferraz.com): o que os dados de 2026 mostram sobre o llms.txt na prática.
 - [Gerador de llms.txt](https://lucasferrazseo.com/ferramentas/gerador-de-llms-txt/) (ferramenta on-line gratuita da Lucas Ferraz SEO): monta um llms.txt no navegador, pronto para validar com esta CLI.
 
 ## Repositórios relacionados
